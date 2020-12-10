@@ -41,12 +41,7 @@ export default class JsonPayloadView extends Vue {
         try {
             let obj = JSON.parse(data)
 
-            if (
-                obj.hasOwnProperty('title') &&
-                obj.hasOwnProperty('version') &&
-                obj.hasOwnProperty('type') &&
-                obj.hasOwnProperty('img')
-            ) {
+            if (obj.hasOwnProperty('avalanche')) {
                 return true
             } else {
                 return false
